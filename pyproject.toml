@@ -1,0 +1,24 @@
+[project]
+name = "click_template"
+version = "0.1"
+description = "template project to create a click cli tool"
+readme = "README.md"
+authors = [{name = "Jonathan Van den Broeck", email = "j.vandenbroeck@outlook.com"}]
+requires-python = ">=3.9"
+classifiers = []
+dependencies = [
+    "click",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.3.0",
+    "ruff>=0.14.6",
+]
+
+[project.scripts]
+click-template = "click_template.cli:cli"
